@@ -25,7 +25,7 @@ const Back: React.FC = () => (
 // Viewer stake: the "only 3 left" rush is spending your money.
 export const V10Thumb: React.FC = () => (
   <Stage theme={T} back={<Back />} front={<>
-    <Words lines={[["IT'S A", false], ["TRAP.", true]]} size={210} />
+    <Words lines={[["ONLY 3", false], ["LEFT?", false], ["IT'S A", true], ["LIE.", true]]} size={165} />
     <K.At x={1500} y={430} r={6} s={1.1}>
       <rect x={-210} y={-380} width={420} height={760} rx={50} fill={T.line} />
       <rect x={-185} y={-340} width={370} height={680} rx={30} fill={W_} />
