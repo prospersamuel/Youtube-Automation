@@ -57,6 +57,10 @@ Video files are not in this repo (too big). They were sent in the Claude chat; k
 | Tue 2 Feb | Short | video 12 short1-being-used.mp4 | videos/12-spot-manipulators/upload/shorts.md |
 | Wed 3 Feb | Short | video 12 short2-isolation.mp4 | videos/12-spot-manipulators/upload/shorts.md |
 | Thu 4 Feb | Short | video 12 short3-hot-cold.mp4 | videos/12-spot-manipulators/upload/shorts.md |
+| **Mon 8 Feb** | **Long: video 13** | video13-music.mp4 | videos/13-charge-more/upload/youtube.md |
+| Tue 9 Feb | Short | video 13 short1-cheapest-customers.mp4 | videos/13-charge-more/upload/shorts.md |
+| Wed 10 Feb | Short | video 13 short2-race-to-bottom.mp4 | videos/13-charge-more/upload/shorts.md |
+| Thu 11 Feb | Short | video 13 short3-better-results.mp4 | videos/13-charge-more/upload/shorts.md |
 
 Videos 10 onwards are added below as they are finished.
 
@@ -64,5 +68,4 @@ Videos 10 onwards are added below as they are finished.
 
 | Date | Video | Topic |
 |---|---|---|
-| Mon 8 Feb | 13 | Why charging more can get you more customers (topic 20) |
 | Mon 15 Feb | 14 | Why wanting it badly isn't enough (topic 25) |
