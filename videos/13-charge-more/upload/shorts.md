@@ -8,7 +8,7 @@ Description: Your price chooses your customers. Full video: LINK
 Tags: pricing strategy, better clients, small business, freelancing, 100m offers
 Pinned comment: Who was your most difficult customer, and what did they pay? 👇 Full video: LINK
 
-## Short 2: short2-race-to-bottom.mp4 (0:22)
+## Short 2: short2-race-to-bottom.mp4 (0:23)
 Title: Why being the cheapest keeps you broke #shorts #business
 Description: There will always be someone cheaper. Full video: LINK
 Tags: race to the bottom, pricing, small business tips, entrepreneur, raise your prices
