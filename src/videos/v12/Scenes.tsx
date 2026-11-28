@@ -40,7 +40,7 @@ export const V12_END = VEND;
 const Office = (t: number, zoom: number) =>
   room(t, zoom, <>
     {pip(t, 520, [[0, poses.idle], [c("Six months later"), poses.slump]], t < c("Six months later") ? "smile" : "sad")}
-    <Other theme={T} x={900} pose={t < c("Six months later") ? "wave" : "idle"} outfit="hoodie" />
+    <Other theme={T} x={900} pose={t < c("Six months later") ? "wave" : "idle"} />
     {t < c("Six months later") ? (
       <>
         {pill(t, c("praises his work"), 1400, 220, "Praise in every meeting", 640, T.accent2)}
@@ -73,14 +73,14 @@ const Steps = (t: number, zoom: number) => {
   const at = [c("something tiny"), c("a little bigger"), c("Each step"), c("how far")];
   return room(t, zoom, <>
     {at.map((a, i) => (
-      <K.At key={i} x={760 + i * 260} y={880 - (i + 1) * 70} s={pop(t, a)}>
-        <rect x={-120} y={0} width={240} height={(i + 1) * 140} fill={i === 3 ? T.accent : T.accent2} stroke={T.line} strokeWidth={6} />
+      <K.At key={i} x={760 + i * 260} y={S.FLOOR} s={pop(t, a)}>
+        <rect x={-120} y={-(i + 1) * 140} width={240} height={(i + 1) * 140} fill={i === 3 ? T.accent : T.accent2} stroke={T.line} strokeWidth={6} />
       </K.At>
     ))}
     {pip(t, 300, [[0, poses.idle], [c("how far"), poses.think]], t < c("how far") ? "smile" : "wonder")}
-    {pill(t, c("something tiny"), 760, 160, "A tiny ask", 400, T.line)}
-    {pill(t, c("a little bigger"), 1150, 160, "A bit bigger", 420, T.accent2)}
-    {pill(t, c("how far"), 1450, 290, "How did I get here?", 580, T.accent, -2)}
+    {pill(t, c("something tiny"), 760, 200, "A tiny ask", 400, T.line)}
+    {pill(t, c("a little bigger"), 1150, 330, "A bit bigger", 420, T.accent2)}
+    {pill(t, c("how far"), 1500, 460, "Far, one step at a time", 660, T.accent, -2)}
   </>);
 };
 
@@ -125,7 +125,7 @@ export const scenes = sequence(
     ]),
     title(para("The fifth move"), 5, ["The favour", "that grows"]),
     { at: para("It starts with something tiny") - 0.3, render: Steps },
-    list(para("So how do you protect"), "PROTECT YOURSELF", (t) => pip(t, 250, [[0, aim]], "smile"), [
+    list(para("So how do you protect"), "STAY SAFE", (t) => pip(t, 250, [[0, aim]], "smile"), [
       { text: "Watch actions over time", at: c("The first move is to watch") },
       { text: "Keep your circle wide", at: c("The second move is to keep") },
       { text: "Notice how you feel", at: c("The third move is to notice") },

@@ -26,7 +26,7 @@ const Back: React.FC = () => (
 export const V14Thumb: React.FC = () => (
   <Stage theme={T} back={<Back />} front={<>
     <Words lines={[["STOP", false], ["WISHING.", true]]} size={210} />
-    <K.At x={1250} y={250} r={-6}>
+    <K.At x={1420} y={220} r={-6}>
       <ellipse rx={220} ry={130} fill={W_} stroke={T.line} strokeWidth={6} strokeDasharray="18 14" />
       <K.Txt y={18} size={56} weight={700} fill={T.line} opacity={0.5}>SOMEDAY...</K.Txt>
       <path d="M-200 -110 L200 110" stroke={T.accent} strokeWidth={18} strokeLinecap="round" />

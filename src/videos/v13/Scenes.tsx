@@ -42,11 +42,11 @@ const Cheap = (t: number, zoom: number) =>
     <S.Desk t={T} x={760} w={520} top={700} />
     <S.Laptop t={T} x={760} y={700} />
     {pip(t, 460, [[0, poses.read], [c("barely anything left"), poses.slump]], t < c("haggle") ? "smile" : "sad")}
-    <K.At x={1450} y={300} s={pop(t, 0.4)} r={-4}>
+    <K.At x={1450} y={250} s={pop(t, 0.4) * 0.8} r={-4}>
       <K.PriceTag t={T} amount="$300" note="cheapest in town" />
     </K.At>
-    {pill(t, c("twelve hour days"), 1400, 560, "12-hour days", 420, T.line)}
-    {pill(t, c("haggle"), 1400, 680, "Haggling, late payments", 640, T.accent)}
+    {pill(t, c("twelve hour days"), 1400, 640, "12-hour days", 420, T.line)}
+    {pill(t, c("haggle"), 1400, 770, "Haggling, late payments", 640, T.accent)}
     {pill(t, c("Tripling his price"), 960, 120, "Triple your price?", 560, T.accent2, -2)}
   </>);
 
@@ -54,12 +54,12 @@ const Race = (t: number, zoom: number) => {
   const k = ramp(t, c("whoever is willing"), 3);
   return room(t, zoom, <>
     {[0, 1, 2].map((i) => (
-      <K.At key={i} x={500 + i * 450} y={420 + i * 120 * k}>
+      <K.At key={i} x={500 + i * 450} y={420 + i * 80 * k}>
         <K.PriceTag t={T} amount={["$300", "$250", "$199"][i]} note="" size={80} />
       </K.At>
     ))}
-    {pill(t, c("always be someone cheaper"), 960, 860, "Someone is always cheaper", 720, T.line)}
-    {pill(t, c("cheap means risky"), 960, 140, "Cheap looks risky", 520, T.accent, 2)}
+    {pill(t, c("always be someone cheaper"), 640, 140, "Someone is always cheaper", 720, T.line)}
+    {pill(t, c("cheap means risky"), 1380, 140, "Cheap looks risky", 520, T.accent, 2)}
   </>);
 };
 
@@ -70,11 +70,11 @@ const Cycle = (t: number, zoom: number) => {
     { text: "Better results", at: c("Better results bring") },
     { text: "More referrals", at: c("more referrals") },
   ];
-  const pos = [[960, 220], [1460, 520], [960, 820], [460, 520]];
+  const pos = [[960, 180], [1590, 520], [960, 860], [330, 520]];
   return room(t, zoom, <>
     <circle cx={960} cy={520} r={300} fill="none" stroke={T.line} strokeWidth={8} strokeDasharray="20 20" opacity={pop(t, items[0].at)} />
-    {items.map((it, i) => pill(t, it.at, pos[i][0], pos[i][1], it.text, 520, i % 2 ? T.accent2 : T.accent))}
-    {pill(t, c("in reverse"), 960, 520, "Cheap = same cycle, backwards", 760, T.line, -3)}
+    {items.map((it, i) => pill(t, it.at, pos[i][0], pos[i][1], it.text, 470, i % 2 ? T.accent2 : T.accent))}
+    {pill(t, c("in reverse"), 960, 520, "Cheap: same cycle, backwards", 600, T.line, -3)}
   </>);
 };
 
@@ -84,7 +84,7 @@ const Back = (t: number, zoom: number) =>
     <K.At x={1450} y={300} s={pop(t, c("triples his price"))} r={-4}>
       <K.PriceTag t={T} amount="$900" note="fast + 3 months support" />
     </K.At>
-    <Other theme={T} x={1150} pose={t < c("say yes faster") ? "idle" : "cheer"} outfit="hoodie" />
+    <Other theme={T} x={880} pose={t < c("say yes faster") ? "idle" : "cheer"} outfit="hoodie" />
     {pill(t, c("say yes faster"), 1450, 600, "Yes faster, pay on time", 640, T.accent2)}
     {pill(t, c("works fewer hours"), 1450, 740, "Fewer hours, better work", 680, T.accent)}
   </>);

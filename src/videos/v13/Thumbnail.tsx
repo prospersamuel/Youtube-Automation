@@ -28,7 +28,7 @@ export const V13Thumb: React.FC = () => (
     <Words lines={[["CHARGE", false], ["3X", true], ["MORE.", false]]} size={190} />
     <K.At x={1180} y={260} r={-6} s={0.9}>
       <K.PriceTag t={T} amount="$300" note="" />
-      <path d="M-170 -40 L170 40" stroke={T.accent} strokeWidth={18} strokeLinecap="round" />
+      <path d="M-150 110 L150 190" stroke={T.line} strokeWidth={18} strokeLinecap="round" />
     </K.At>
     <K.At x={1620} y={260} r={5} s={1.2}><K.PriceTag t={T} amount="$900" note="" /></K.At>
     <Stickman theme={T} outfit="scarf" x={1300} floorY={1160} scale={1.4} pose={poses.cheer} expression="open" />

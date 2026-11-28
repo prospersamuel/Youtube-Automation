@@ -24,14 +24,14 @@ const Back: React.FC = () => (
 );
 // Viewer stake: quitting early costs you the money at the end of the curve.
 export const V11Thumb: React.FC = () => {
-  const pts = Array.from({ length: 41 }, (_, i) => { const u = i / 40; return `${1000 + u * 820} ${960 - ((Math.pow(1.1, u * 40) - 1) / (Math.pow(1.1, 40) - 1)) * 700}`; });
+  const pts = Array.from({ length: 41 }, (_, i) => { const u = i / 40; return `${1220 + u * 600} ${960 - ((Math.pow(1.1, u * 40) - 1) / (Math.pow(1.1, 40) - 1)) * 700}`; });
   return (
     <Stage theme={T} back={<Back />} front={<>
       <Words lines={[["QUITTING", false], ["COSTS", false], ["MILLIONS.", true]]} size={170} />
       <path d={"M" + pts.join(" L")} stroke={T.line} strokeWidth={18} fill="none" strokeLinecap="round" />
       <CashStack theme={T} x={1760} y={270} n={7} w={240} />
-      <Stickman theme={T} outfit="scarf" x={1120} floorY={1160} scale={1.25} pose={poses.walk} expression="sad" />
-      <K.At x={1240} y={790} r={-4}><K.Pill t={T} text="I QUIT HERE" w={400} fill={T.accent} /></K.At>
+      <Stickman theme={T} outfit="scarf" x={1020} floorY={1160} scale={1.25} pose={poses.walk} expression="sad" />
+      <K.At x={1420} y={860} r={-4}><K.Pill t={T} text="MOST QUIT HERE" w={440} fill={T.accent} /></K.At>
     </>} />
   );
 };

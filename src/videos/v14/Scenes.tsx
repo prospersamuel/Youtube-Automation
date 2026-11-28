@@ -50,12 +50,12 @@ const Note: React.FC<{ lines: string[] }> = ({ lines }) => (
 const Dream = (t: number, zoom: number) =>
   room(t, zoom, <>
     {pip(t, 520, [[0, poses.think], [c("still in the same job"), poses.slump]], t < c("still in the same job") ? "wonder" : "sad")}
-    <K.At x={1150} y={320} s={pop(t, 0.4)}>
-      <S.ThoughtBubble t={T} x={0} y={0} />
-      <K.Txt y={20} size={52} weight={700} fill={T.line}>MY BUSINESS</K.Txt>
+    <K.At x={1300} y={300} s={pop(t, 0.4)}>
+      <K.Panel t={T} w={620} h={200} />
+      <K.Txt x={0} y={20} size={60} weight={700} fill={T.line}>MY OWN BUSINESS</K.Txt>
     </K.At>
-    {pill(t, c("Every new year"), 1400, 620, "This year! (again)", 520, T.accent2)}
-    {pill(t, c("still in the same job"), 1400, 760, "Years later: same job", 600, T.accent, -2)}
+    {pill(t, c("Every new year"), 1300, 560, "This year! (again)", 520, T.accent2)}
+    {pill(t, c("still in the same job"), 1300, 700, "Years later: same job", 600, T.accent, -2)}
   </>);
 
 const Exact = (t: number, zoom: number) => {
@@ -70,7 +70,7 @@ const Exact = (t: number, zoom: number) => {
       <g key={i}>
         <K.At x={760} y={260 + i * 190} s={pop(t, at - 1)}>
           <K.Pill t={T} text={a} w={460} fill={T.line} />
-          <K.CrossOut t={T} k={ramp(t, at - 0.3, 0.4)} />
+          <path d={`M-200 0 L${-200 + 400 * ramp(t, at - 0.3, 0.4)} 0`} stroke={T.accent} strokeWidth={12} strokeLinecap="round" />
         </K.At>
         {pill(t, at, 1400, 260 + i * 190, b, 560, T.accent2)}
       </g>
@@ -85,19 +85,19 @@ const Daily = (t: number, zoom: number) =>
     <K.At x={1250} y={420} r={-4} s={pop(t, c("Write it down"))}>
       <Note lines={["Exact.", "Dated.", "Every day."]} />
     </K.At>
-    {pill(t, c("in the morning"), 1250, 760, "Morning", 360, T.accent2)}
-    {pill(t, c("again at night"), 1250, 880, "And night", 360, T.line)}
+    {pill(t, c("in the morning"), 1650, 560, "Morning", 360, T.accent2)}
+    {pill(t, c("again at night"), 1650, 680, "And night", 360, T.line)}
   </>);
 
 const Back = (t: number, zoom: number) =>
   room(t, zoom, <>
     {pip(t, 460, [[0, poses.read], [c("By July"), poses.cheer]], "smile")}
-    <K.At x={1350} y={330} r={-4} s={pop(t, c("paying customers"))}>
+    <K.At x={1350} y={260} r={-4} s={pop(t, c("paying customers"))}>
       <Note lines={["10 customers", "by end of June"]} />
     </K.At>
-    {pill(t, c("evenings a week"), 1350, 640, "Two evenings a week", 600, T.accent2)}
-    {pill(t, c("changes it"), 1350, 770, "Plan failed. Changed it.", 640, T.line)}
-    {pill(t, c("By July"), 1350, 900, "July: 12 customers", 560, T.accent, -2)}
+    {pill(t, c("evenings a week"), 1350, 540, "Two evenings a week", 600, T.accent2)}
+    {pill(t, c("changes it"), 1350, 660, "Plan failed. Changed it.", 640, T.line)}
+    {pill(t, c("By July"), 1350, 780, "July: 12 customers", 560, T.accent, -2)}
   </>);
 
 export const scenes = sequence(
@@ -123,7 +123,7 @@ export const scenes = sequence(
       { text: "Every result has a price.", at: c("Every result costs") },
       { text: "Time. Comfort. Evenings.", at: c("comfort money"), accent: true },
     ]),
-    quote(para("Most people skip"), "WHY PEOPLE BACK OFF", (t) => pip(t, 260, [[0, poses.think]], "sad"), [
+    quote(para("Most people skip"), "THE TRAP", (t) => pip(t, 260, [[0, poses.think]], "sad"), [
       { text: "They never decide the price.", at: c("never decide on the price") },
       { text: "So they back away.", at: c("they back away"), accent: true },
     ], 68),

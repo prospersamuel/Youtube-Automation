@@ -31,6 +31,6 @@ export const V12Thumb: React.FC = () => (
       <line key={i} x1={x} y1={140} x2={[1290, 1330, 1520, 1500][i]} y2={[640, 470, 560, 900][i]} stroke={T.line} strokeWidth={5} />
     ))}
     <Stickman theme={T} outfit="scarf" x={1400} floorY={1160} scale={1.45} pose={poses.slump} expression="sad" />
-    <Other theme={T} x={1800} scale={1.2} pose="wave" outfit="hoodie" />
+    <Other theme={T} x={1700} scale={1.2} pose="wave" outfit="hoodie" />
   </>} />
 );
