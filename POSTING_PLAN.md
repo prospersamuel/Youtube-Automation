@@ -45,6 +45,10 @@ Video files are not in this repo (too big). They were sent in the Claude chat; k
 | Tue 12 Jan | Short | video 9 short1-quit-before.mp4 | videos/09-quit-before-it-works/upload/shorts.md |
 | Wed 13 Jan | Short | video 9 short2-valley.mp4 | videos/09-quit-before-it-works/upload/shorts.md |
 | Thu 14 Jan | Short | video 9 short3-never-miss-twice.mp4 | videos/09-quit-before-it-works/upload/shorts.md |
+| **Mon 18 Jan** | **Long: video 10** | video10-music.mp4 | videos/10-only-3-left/upload/youtube.md |
+| Tue 19 Jan | Short | video 10 short1-didnt-want.mp4 | videos/10-only-3-left/upload/shorts.md |
+| Wed 20 Jan | Short | video 10 short2-fake-timer.mp4 | videos/10-only-3-left/upload/shorts.md |
+| Thu 21 Jan | Short | video 10 short3-one-rule.mp4 | videos/10-only-3-left/upload/shorts.md |
 
 Videos 10 onwards are added below as they are finished.
 
@@ -52,7 +56,6 @@ Videos 10 onwards are added below as they are finished.
 
 | Date | Video | Topic |
 |---|---|---|
-| Mon 18 Jan | 10 | Why you keep buying things you don't need (topic 18) |
 | Mon 25 Jan | 11 | Why most people quit before compounding pays off (topic 6) |
 | Mon 1 Feb | 12 | How manipulators gain power over you, and how to spot it (topic 23) |
 | Mon 8 Feb | 13 | Why charging more can get you more customers (topic 20) |
