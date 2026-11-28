@@ -2,7 +2,7 @@
 
 ## Title
 
-Why "Only 3 Left" Works on Your Brain
+Why You Keep Buying Things You Don't Need
 
 ## Description
 

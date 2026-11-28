@@ -25,8 +25,8 @@ const Back: React.FC = () => (
 // Viewer stake: the "only 3 left" rush is spending your money.
 export const V10Thumb: React.FC = () => (
   <Stage theme={T} back={<Back />} front={<>
-    <Words lines={[["ONLY 3", false], ["LEFT?", false], ["IT'S A", true], ["LIE.", true]]} size={165} />
-    <K.At x={1500} y={430} r={6} s={1.1}>
+    <Words lines={[["YOU", false], ["DIDN'T", false], ["NEED IT.", true]]} size={190} />
+    <K.At x={1420} y={400} r={6} s={0.85}>
       <rect x={-210} y={-380} width={420} height={760} rx={50} fill={T.line} />
       <rect x={-185} y={-340} width={370} height={680} rx={30} fill={W_} />
       <circle cx={0} cy={-150} r={100} fill="none" stroke={T.line} strokeWidth={22} />
@@ -36,5 +36,11 @@ export const V10Thumb: React.FC = () => (
     </K.At>
     <Stickman theme={T} outfit="scarf" x={1020} floorY={1160} scale={1.4} pose={poses.phone} expression="wonder" />
     <K.At x={1180} y={420}><K.SweatDrop t={T} /></K.At>
+    <K.At x={1740} y={640} r={-8}>
+      <path d="M-130 -260 H130 V240 l-26 20 -26 -20 -26 20 -26 -20 -26 20 -26 -20 -26 20 -26 -20 -26 20 -26 -20 Z" fill={W_} stroke={T.line} strokeWidth={6} />
+      <K.Txt x={0} y={-190} size={40} weight={700} fill={T.line}>RECEIPT</K.Txt>
+      {["$199", "$49", "$89", "$65"].map((a, i) => <K.Txt key={i} x={0} y={-110 + i * 70} size={46} fill={T.line}>{a}</K.Txt>)}
+      <K.Txt x={0} y={200} size={52} weight={700} fill={T.accent}>$402</K.Txt>
+    </K.At>
   </>} />
 );

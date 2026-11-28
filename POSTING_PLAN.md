@@ -52,7 +52,7 @@ Videos 10 onwards are added below as they are finished.
 
 | Date | Video | Topic |
 |---|---|---|
-| Mon 18 Jan | 10 | Why "only 3 left" works on your brain (topic 18) |
+| Mon 18 Jan | 10 | Why you keep buying things you don't need (topic 18) |
 | Mon 25 Jan | 11 | Why most people quit before compounding pays off (topic 6) |
 | Mon 1 Feb | 12 | How manipulators gain power over you, and how to spot it (topic 23) |
 | Mon 8 Feb | 13 | Why charging more can get you more customers (topic 20) |
