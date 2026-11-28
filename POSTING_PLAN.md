@@ -49,6 +49,10 @@ Video files are not in this repo (too big). They were sent in the Claude chat; k
 | Tue 19 Jan | Short | video 10 short1-didnt-want.mp4 | videos/10-only-3-left/upload/shorts.md |
 | Wed 20 Jan | Short | video 10 short2-fake-timer.mp4 | videos/10-only-3-left/upload/shorts.md |
 | Thu 21 Jan | Short | video 10 short3-one-rule.mp4 | videos/10-only-3-left/upload/shorts.md |
+| **Mon 25 Jan** | **Long: video 11** | video11-music.mp4 | videos/11-compounding-quit/upload/youtube.md |
+| Tue 26 Jan | Short | video 11 short1-quit-too-early.mp4 | videos/11-compounding-quit/upload/shorts.md |
+| Wed 27 Jan | Short | video 11 short2-time-beats-talent.mp4 | videos/11-compounding-quit/upload/shorts.md |
+| Thu 28 Jan | Short | video 11 short3-check-less.mp4 | videos/11-compounding-quit/upload/shorts.md |
 
 Videos 10 onwards are added below as they are finished.
 
@@ -56,7 +60,6 @@ Videos 10 onwards are added below as they are finished.
 
 | Date | Video | Topic |
 |---|---|---|
-| Mon 25 Jan | 11 | Why most people quit before compounding pays off (topic 6) |
 | Mon 1 Feb | 12 | How manipulators gain power over you, and how to spot it (topic 23) |
 | Mon 8 Feb | 13 | Why charging more can get you more customers (topic 20) |
 | Mon 15 Feb | 14 | Why wanting it badly isn't enough (topic 25) |
