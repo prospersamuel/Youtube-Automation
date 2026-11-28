@@ -49,4 +49,6 @@ Books the owner has read: Psychology of Money, Atomic Habits, Rich Dad Poor Dad,
 - `POSTING_PLAN.md` (repo root) is the owner's day-by-day calendar: keep it updated whenever a video or its Shorts are finished. Every shorts.md and youtube.md has a pinned comment.
 - Videos 6-9 (topics 4, 9, 5, 14): done, rendered with music, thumbnails, youtube.md and shorts.md written; uploads 21 Dec, 28 Dec, 4 Jan, 11 Jan. Scenes in `src/videos/v06..v09/`.
 - Owner rule: cover ALL 7 books in rotation. Video 14 = topic 25 (first Think and Grow Rich). Topic 24 overlaps video 9, hold it.
-- Next: videos 10-14 planned in POSTING_PLAN.md (owner has usage until it expires; working in batches of 4: scripts + audio for approval, then animate/render one by one).
+- Videos 10-14 (topics 18, 6, 23, 20, 25): done, rendered with music, thumbnails, youtube.md and shorts.md written; uploads 18 Jan to 15 Feb. Scenes in `src/videos/v10..v14/`. Video 10 title changed to "Why You Keep Buying Things You Don't Need".
+- Shorts tip: recut-shorts cut() with a piece far from the others (e.g. 40s and 200s) can run out of memory; pick nearby lines.
+- Next: topics left: 2, 3, 7, 8, 11, 12, 13, 16, 17, 21, 24. Rotate all 7 books (Rich Dad as main source still unused: topics 3, 8).

@@ -61,11 +61,13 @@ Video files are not in this repo (too big). They were sent in the Claude chat; k
 | Tue 9 Feb | Short | video 13 short1-cheapest-customers.mp4 | videos/13-charge-more/upload/shorts.md |
 | Wed 10 Feb | Short | video 13 short2-race-to-bottom.mp4 | videos/13-charge-more/upload/shorts.md |
 | Thu 11 Feb | Short | video 13 short3-better-results.mp4 | videos/13-charge-more/upload/shorts.md |
+| **Mon 15 Feb** | **Long: video 14** | video14-music.mp4 | videos/14-wanting-isnt-enough/upload/youtube.md |
+| Tue 16 Feb | Short | video 14 short1-dreams-stay-dreams.mp4 | videos/14-wanting-isnt-enough/upload/shorts.md |
+| Wed 17 Feb | Short | video 14 short2-back-away.mp4 | videos/14-wanting-isnt-enough/upload/shorts.md |
+| Thu 18 Feb | Short | video 14 short3-too-vague.mp4 | videos/14-wanting-isnt-enough/upload/shorts.md |
 
 Videos 10 onwards are added below as they are finished.
 
 ## Planned (not made yet)
 
-| Date | Video | Topic |
-|---|---|---|
-| Mon 15 Feb | 14 | Why wanting it badly isn't enough (topic 25) |
+Nothing yet. Next videos come from the remaining topics in CLAUDE.md.
