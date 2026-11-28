@@ -53,6 +53,10 @@ Video files are not in this repo (too big). They were sent in the Claude chat; k
 | Tue 26 Jan | Short | video 11 short1-quit-too-early.mp4 | videos/11-compounding-quit/upload/shorts.md |
 | Wed 27 Jan | Short | video 11 short2-time-beats-talent.mp4 | videos/11-compounding-quit/upload/shorts.md |
 | Thu 28 Jan | Short | video 11 short3-check-less.mp4 | videos/11-compounding-quit/upload/shorts.md |
+| **Mon 1 Feb** | **Long: video 12** | video12-music.mp4 | videos/12-spot-manipulators/upload/youtube.md |
+| Tue 2 Feb | Short | video 12 short1-being-used.mp4 | videos/12-spot-manipulators/upload/shorts.md |
+| Wed 3 Feb | Short | video 12 short2-isolation.mp4 | videos/12-spot-manipulators/upload/shorts.md |
+| Thu 4 Feb | Short | video 12 short3-hot-cold.mp4 | videos/12-spot-manipulators/upload/shorts.md |
 
 Videos 10 onwards are added below as they are finished.
 
@@ -60,6 +64,5 @@ Videos 10 onwards are added below as they are finished.
 
 | Date | Video | Topic |
 |---|---|---|
-| Mon 1 Feb | 12 | How manipulators gain power over you, and how to spot it (topic 23) |
 | Mon 8 Feb | 13 | Why charging more can get you more customers (topic 20) |
 | Mon 15 Feb | 14 | Why wanting it badly isn't enough (topic 25) |
