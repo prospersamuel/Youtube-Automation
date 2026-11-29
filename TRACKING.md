@@ -23,9 +23,17 @@ Edit this file on GitHub (pencil icon) or keep it in your notes and paste it to 
 
 ## Shorts (write the best one of each video)
 
-| Video | Best Short title | Views 7d | Stayed to watch |
+| Video | Short title | Posted | Views (29 Nov) |
 |---|---|---|---|
-| | | | |
+| 2 | Start tiny, then climb: how habits really grow | 28 Nov | 246 |
+| 2 | Why you quit new habits by day 9 | 26 Nov | 151 |
+| 2 | The 2-minute rule for starting any habit | 27 Nov | 82 |
+| 1 | The rat race in 60 seconds | 23 Nov | 23 |
+| 1 | Pay yourself first | 25 Nov | 1 |
+| 1 | Rich vs wealthy: what's the difference? | 24 Nov | 1 |
+| 1 | He got a raise. Why is he still broke? | 22 Nov | 1 |
+
+Long videos on 29 Nov: video 1 = 3 views, video 2 = 6 views.
 
 ## What to do with the numbers (no Claude needed)
 
